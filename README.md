@@ -1,61 +1,55 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-v4.png" />
-  <source media="(max-width: 1279px)" srcset="assets/banner-tablet-v4.png" />
-  <img src="assets/banner-desktop-v4.png" width="100%" alt="Hi. Computer vision and robotics. Code, experiments, and things I build." />
+  <source media="(prefers-color-scheme: dark) and (max-width: 650px)" srcset="assets/paper/cover-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper/cover-wide-dark.svg">
+  <source media="(max-width: 650px)" srcset="assets/paper/cover-mobile.svg">
+  <img src="assets/paper/cover-wide.svg" width="100%" alt="xhr-CHN · Vision meets robotics. A pick-and-place arm with sketches of two-view geometry, a tilted relative orbit, and corner tracking.">
 </picture>
 
-<p><picture><img src="assets/about-label-v4.png" width="165" height="30" alt="A few notes about me" /></picture></p>
+## Selected work
 
-<p><picture><img src="assets/selected-work-v4.png" width="153" height="42" alt="Selected work" /></picture></p>
-
-<p><a href="https://github.com/xhr-CHN/causal-rgb-pose-fall-event-detection">
+<a href="https://github.com/xhr-CHN/causal-rgb-pose-fall-event-detection">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-1-title-mobile-v4.png" />
-  <source media="(max-width: 1279px)" srcset="assets/project-1-title-tablet-v4.png" />
-  <img src="assets/project-1-title-desktop-v4.png" width="100%" alt="01 · Fall event detection" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 650px)" srcset="assets/paper/fall-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper/fall-wide-dark.svg">
+  <source media="(max-width: 650px)" srcset="assets/paper/fall-mobile.svg">
+  <img src="assets/paper/fall-wide.svg" width="100%" alt="Fall event detection. Causal RGB–pose modeling and event-level evaluation.">
 </picture>
-</a></p>
+</a>
 
-<p><a href="https://github.com/xhr-CHN/jetson-ros2-object-detection">
+<a href="https://github.com/xhr-CHN/jetson-ros2-object-detection">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-2-title-mobile-v4.png" />
-  <source media="(max-width: 1279px)" srcset="assets/project-2-title-tablet-v4.png" />
-  <img src="assets/project-2-title-desktop-v4.png" width="100%" alt="02 · Vision on the edge" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 650px)" srcset="assets/paper/edge-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper/edge-wide-dark.svg">
+  <source media="(max-width: 650px)" srcset="assets/paper/edge-mobile.svg">
+  <img src="assets/paper/edge-wide.svg" width="100%" alt="Vision on the edge. Object detection on Jetson with ROS 2.">
 </picture>
-</a></p>
+</a>
 
-<p><a href="https://github.com/xhr-CHN/mecharm-fixed-point-pick-place">
+<a href="https://github.com/xhr-CHN/mecharm-fixed-point-pick-place">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-3-title-mobile-v4.png" />
-  <source media="(max-width: 1279px)" srcset="assets/project-3-title-tablet-v4.png" />
-  <img src="assets/project-3-title-desktop-v4.png" width="100%" alt="03 · From simulation to motion" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 650px)" srcset="assets/paper/arm-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper/arm-wide-dark.svg">
+  <source media="(max-width: 650px)" srcset="assets/paper/arm-mobile.svg">
+  <img src="assets/paper/arm-wide.svg" width="100%" alt="From simulation to motion. Fixed-point pick-and-place with mechArm 270 and Isaac Sim.">
 </picture>
-</a></p>
-
-<p><picture><img src="assets/workbench-v4.png" width="200" height="42" alt="On my workbench" /></picture></p>
+</a>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/tools-mobile-v4.png" />
-  <source media="(max-width: 1279px)" srcset="assets/tools-tablet-v4.png" />
-  <img src="assets/tools-desktop-v4.png" width="100%" alt="Python, PyTorch, OpenCV, ROS, Jetson, Git" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 650px)" srcset="assets/paper/workbench-mobile-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/paper/workbench-wide-dark.svg">
+  <source media="(max-width: 650px)" srcset="assets/paper/workbench-mobile.svg">
+  <img src="assets/paper/workbench-wide.svg" width="100%" alt="On my workbench · Python, PyTorch, OpenCV, ROS, Jetson and Git.">
 </picture>
 
 <details>
-<summary><picture><img src="assets/map-label-v4.png" width="97" height="30" alt="Project map" /></picture></summary>
-
-<img src="assets/project-map-v4.png" width="422" alt="Three independent areas: human motion, edge perception, and robot manipulation." />
-
+<summary>Project map</summary>
+<ul>
+<li>Human motion · <a href="https://github.com/xhr-CHN/causal-rgb-pose-fall-event-detection">Fall event detection</a></li>
+<li>Edge perception · <a href="https://github.com/xhr-CHN/jetson-ros2-object-detection">Vision on the edge</a></li>
+<li>Robot manipulation · <a href="https://github.com/xhr-CHN/mecharm-fixed-point-pick-place">From simulation to motion</a></li>
+</ul>
 </details>
 
-<details>
-<summary><picture><img src="assets/activity-label-v4.png" width="120" height="30" alt="GitHub activity" /></picture></summary>
+<p><a href="https://github.com/xhr-CHN?tab=overview#js-contribution-activity">GitHub activity ↗</a> &nbsp;·&nbsp; <a href="https://github.com/xhr-CHN?tab=repositories">All repositories ↗</a></p>
 
-<img src="assets/stats.svg" width="400" alt="GitHub README Stats for xhr-CHN. Saved snapshot, refreshed by the included workflow." />
-
-[All repositories ↗](https://github.com/xhr-CHN?tab=repositories)
-
-</details>
-
----
-
-<p><picture><img src="assets/footer-note-v4.png" width="199" height="32" alt="Small steps. Real projects." /></picture></p>
+<sub>Small steps. Real projects.</sub>
